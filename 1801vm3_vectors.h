@@ -1,0 +1,17 @@
+#pragma once
+
+#define VECTOR_TIMER_INTERRUPT          0000100
+#define VECTOR_ERROR                    0000004
+#define VECTOR_MMU_ERROR                0000250
+#define VECTOR_COPROCESSOR_INTERRUPT    0000244
+#define VECTOR_POWER_ON_EVENT           0000024
+#define VECTOR_ILLEGAL_INSTRUCTION      0000010
+#define VECTOR_BROWNOUT_DETECT          0000024
+#define VECTOR_EMT_INTERRUPT            0000030
+#define VECTOR_T_BIT_INTERRUPT          0000014
+#define VECTOR_TRAP_INTERRUPT           0000034
+#define VECTOR_IOT_INTERRUPT            0000020
+
+#define VECTOR_STARTUP                  0173000
+
+#define HALT_SP_INITIAL_VALUE           0100000
